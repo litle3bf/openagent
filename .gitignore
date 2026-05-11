@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+dist/
+build/
+.vite/
+.turbo/
+.next/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Backups
+*.bak
+*.bak.*
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Runtime data (per-instance, not source)
+agent_home/memory/
+agent_home/sessions/
+agent_home/knowledge/
+agent_home/screenshots/
+agent_home/metrics/
+agent_home/workspace/
+agent_home/.notes.md
+agent_home/.cache/
+agent_home/.chromium-profile/
+agent_home/.config/
+agent_home/activity.log

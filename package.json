@@ -1,0 +1,26 @@
+{
+  "name": "openagent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted AI desktop agent. Run an autonomous browser-controlling agent on your own VPS.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/litle3bf/openagent.git"
+  },
+  "homepage": "https://github.com/litle3bf/openagent#readme",
+  "bugs": { "url": "https://github.com/litle3bf/openagent/issues" },
+  "author": "Litle 3BF (@litle3bf)",
+  "workspaces": ["server", "frontend"],
+  "scripts": {
+    "up": "docker compose up -d",
+    "down": "docker compose down",
+    "logs": "docker compose logs -f",
+    "restart": "docker compose restart",
+    "rebuild": "docker compose up -d --build",
+    "doctor": "bash scripts/doctor.sh",
+    "backup": "bash scripts/backup.sh",
+    "update": "bash scripts/update.sh",
+    "uninstall": "bash scripts/uninstall.sh"
+  }
+}

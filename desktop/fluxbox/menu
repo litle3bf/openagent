@@ -1,0 +1,4 @@
+[begin] (OpenAgent)
+[exec] (Terminal) {xterm}
+[exec] (Chrome) {google-chrome --no-sandbox}
+[end]
